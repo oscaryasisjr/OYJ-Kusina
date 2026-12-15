@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: YOUR-LIVE-URL/sitemap.xml

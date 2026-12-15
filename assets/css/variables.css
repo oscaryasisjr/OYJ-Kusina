@@ -1,0 +1,21 @@
+:root {
+
+    /* COLORS */
+    --color-brown: #382319;
+    --color-dark-brown: #24150F;
+
+    --color-gold: #D6A84B;
+    --color-light-gold: #E8C77E;
+
+    --color-cream: #F8F1E5;
+    --color-white: #FFFFFF;
+
+    --color-charcoal: #333333;
+    --color-gray: #777777;
+
+
+    /* FONTS */
+    --font-primary: 'Inter', sans-serif;
+    --font-heading: 'Poppins', sans-serif;
+
+}

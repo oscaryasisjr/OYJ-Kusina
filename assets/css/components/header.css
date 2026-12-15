@@ -1,0 +1,363 @@
+
+/* =====================================
+   OYJ KUSINA - HEADER & NAVIGATION
+   RESPONSIVE VERSION
+===================================== */
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+.header {
+    width: 100%;
+
+    position: sticky;
+    top: 0;
+    left: 0;
+
+    z-index: 1000;
+
+    background: var(--color-dark-brown);
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+.navbar {
+    min-height: 82px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 35px;
+}
+
+
+/* =====================================
+   LOGO
+===================================== */
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    color: var(--color-white);
+
+    font-family: var(--font-heading);
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--color-gold);
+}
+
+
+/* =====================================
+   NAVIGATION MENU
+===================================== */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-menu li {
+    list-style: none;
+}
+
+.nav-link {
+    position: relative;
+
+    display: inline-block;
+    padding: 10px 0;
+
+    color: rgba(255, 255, 255, 0.85);
+
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+    transition: color 0.3s ease;
+}
+
+.nav-link::after {
+    content: '';
+
+    position: absolute;
+    left: 0;
+    bottom: 2px;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--color-gold);
+
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--color-gold);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+
+/* =====================================
+   DESKTOP HEADER CTA BUTTON
+===================================== */
+
+.header-btn {
+    flex-shrink: 0;
+
+    min-height: 44px;
+    padding: 11px 24px;
+
+    font-size: 11px;
+}
+
+
+/* =====================================
+   MOBILE VIEW MENU
+   HIDDEN BY DEFAULT
+===================================== */
+
+.mobile-menu-item {
+    display: none;
+}
+
+.mobile-menu-btn {
+    display: none;
+    text-align: center;
+    text-decoration: none;
+}
+
+
+/* =====================================
+   HAMBURGER BUTTON
+===================================== */
+
+.navbar-toggle {
+    width: 30px;
+    height: 24px;
+
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 0;
+
+    background: transparent;
+    border: none;
+
+    cursor: pointer;
+}
+
+.navbar-toggle span {
+    display: block;
+
+    width: 100%;
+    height: 3px;
+
+    border-radius: 10px;
+
+    background: var(--color-gold);
+
+    transition: all 0.3s ease;
+}
+
+
+/* =====================================
+   HAMBURGER ACTIVE STATE
+===================================== */
+
+.navbar-toggle.active span:nth-child(1) {
+    transform: translateY(10.5px) rotate(45deg);
+}
+
+.navbar-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.navbar-toggle.active span:nth-child(3) {
+    transform: translateY(-10.5px) rotate(-45deg);
+}
+
+
+
+/* =====================================
+   TABLET & MOBILE NAVIGATION
+===================================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        min-height: 75px;
+        gap: 20px;
+    }
+
+    .navbar-toggle {
+        display: flex;
+        margin-left: auto;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+        height: auto;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+
+        padding: 10px 24px 18px;
+
+        background: var(--color-dark-brown);
+
+        border-top: 1px solid rgba(214, 168, 75, 0.2);
+
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+
+        transform: translateY(-10px);
+
+        transition: all 0.3s ease;
+    }
+
+    .nav-menu.active {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+
+        transform: translateY(0);
+    }
+
+    .nav-menu li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-link {
+        display: inline-block;
+        padding: 10px 10px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE VIEW MENU
+===================================== */
+
+.mobile-menu-item {
+    display: none;
+}
+
+.mobile-menu-btn {
+    display: none;
+    text-align: center;
+    text-decoration: none;
+}
+
+
+/* =====================================
+   SMALL MOBILE - 420PX AND BELOW
+===================================== */
+
+@media (max-width: 420px) {
+
+    .navbar > .header-btn {
+        display: none !important;
+    }
+
+    .nav-menu .mobile-menu-item {
+        display: block;
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    .nav-menu .mobile-menu-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 100%;
+        padding: 12px 20px;
+
+        background: var(--color-gold);
+        color: var(--color-dark-brown);
+
+        border-radius: 8px;
+
+        font-family: var(--font-heading);
+        font-size: 13px;
+        font-weight: 700;
+
+        text-decoration: none;
+    }
+
+}
+
+/* =====================================
+   EXTRA SMALL MOBILE - 320PX
+===================================== */
+
+@media (max-width: 320px) {
+
+    /* REDUCE HEADER HEIGHT */
+
+    .navbar {
+        min-height: 58px;
+        gap: 12px;
+    }
+
+    /* REDUCE LOGO SIZE */
+
+    .logo {
+        font-size: 17px;
+        gap: 5px;
+        letter-spacing: 0.5px;
+    }
+
+    /* REDUCE HAMBURGER SIZE */
+
+    .navbar-toggle {
+        width: 24px;
+        height: 19px;
+    }
+
+    .navbar-toggle span {
+        height: 2.5px;
+    }
+
+    /* ADJUST HAMBURGER ANIMATION */
+
+    .navbar-toggle.active span:nth-child(1) {
+        transform: translateY(8.25px) rotate(45deg);
+    }
+
+    .navbar-toggle.active span:nth-child(3) {
+        transform: translateY(-8.25px) rotate(-45deg);
+    }
+
+}

@@ -1,0 +1,334 @@
+
+/* =====================================
+   OYJ KUSINA - HERO SECTION
+===================================== */
+
+
+/* =====================================
+   HERO CONTAINER
+===================================== */
+
+.hero {
+    position: relative;
+
+    min-height: 680px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+
+    background: var(--color-dark-brown);
+}
+
+
+/* =====================================
+   HERO BACKGROUND IMAGE
+===================================== */
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transform: scaleX(-1);
+
+    z-index: 0;
+}
+
+/* =====================================
+   HERO OVERLAY
+===================================== */
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(36, 21, 15, 0.94) 0%,
+        rgba(36, 21, 15, 0.82) 40%,
+        rgba(36, 21, 15, 0.48) 75%,
+        rgba(36, 21, 15, 0.25) 100%
+    );
+
+    z-index: 1;
+}
+
+
+/* =====================================
+   HERO CONTENT
+===================================== */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+    max-width: 1200px;
+}
+
+
+/* =====================================
+   HERO SUBTITLE
+===================================== */
+
+.hero-subtitle {
+    display: inline-block;
+
+    margin-bottom: 22px;
+
+    color: var(--color-light-gold);
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+
+/* =====================================
+   HERO HEADING
+===================================== */
+
+.hero-content h1 {
+    max-width: 760px;
+
+    margin-bottom: 25px;
+
+    color: var(--color-white);
+
+    font-family: var(--font-heading);
+    font-size: clamp(42px, 5.5vw, 72px);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -2px;
+}
+
+.hero-content h1 span {
+    color: var(--color-gold);
+}
+
+
+/* =====================================
+   HERO DESCRIPTION
+===================================== */
+
+.hero-content p {
+    max-width: 570px;
+
+    margin-bottom: 35px;
+
+    color: rgba(255, 255, 255, 0.85);
+
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   HERO ACTIONS
+===================================== */
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 16px;
+
+    margin-bottom: 45px;
+}
+
+
+/* =====================================
+   HERO TAGLINE
+===================================== */
+
+.hero-tagline {
+    display: inline-block;
+
+    color: var(--color-light-gold);
+
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .hero {
+        min-height: 620px;
+    }
+
+    .hero-content {
+        padding-top: 90px;
+        padding-bottom: 90px;
+    }
+
+    .hero-content h1 {
+        max-width: 650px;
+        font-size: clamp(42px, 7vw, 60px);
+    }
+
+    .hero-content p {
+        max-width: 520px;
+    }
+
+    .hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(26, 11, 5, 0.90) 0%,
+            rgba(26, 11, 5, 0.72) 50%,
+            rgba(26, 11, 5, 0.45) 100%
+        );
+    }
+
+    .hero-bg {
+        object-fit: cover;
+        object-position: 20% center;
+
+        transform: scaleX(-1);
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 600px;
+        align-items: center;
+    }
+
+    .hero-bg {
+        object-position: center;
+    }
+
+    .hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(36, 21, 15, 0.88) 0%,
+            rgba(36, 21, 15, 0.68) 60%,
+            rgba(36, 21, 15, 0.40) 100%
+        );
+    }
+
+    .hero-content {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    .hero-subtitle {
+        margin-bottom: 18px;
+
+        font-size: 10px;
+        letter-spacing: 2.5px;
+    }
+
+    .hero-content h1 {
+        max-width: 100%;
+
+        margin-bottom: 20px;
+
+        font-size: clamp(36px, 10vw, 48px);
+        line-height: 1.15;
+        letter-spacing: -1px;
+    }
+
+    .hero-content p {
+        margin-bottom: 28px;
+
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+
+        gap: 12px;
+
+        margin-bottom: 35px;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+    }
+
+    .hero-tagline {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .hero-bg {
+        object-fit: cover;
+        object-position: 20% center;
+
+        transform: scaleX(-1);
+    }
+
+}
+
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 380px) {
+
+    .hero {
+        min-height: 560px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(36, 21, 15, 0.88) 0%,
+            rgba(36, 21, 15, 0.68) 60%,
+            rgba(36, 21, 15, 0.40) 100%
+        );
+    }
+
+}
+
+/* =====================================
+   EXTRA SMALL MOBILE - 320PX
+   FOCUS ON PERSON IN HERO IMAGE
+===================================== */
+
+@media (max-width: 320px) {
+
+    .hero-bg {
+        object-fit: cover;
+        object-position: 20% center;
+
+        transform: scaleX(-1);
+    }
+
+}

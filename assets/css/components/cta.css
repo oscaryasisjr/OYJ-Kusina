@@ -1,0 +1,180 @@
+
+/* =====================================
+   CTA CONTAINER
+===================================== */
+
+.cta {
+    position: relative;
+
+    width: min(100% - 48px, 1200px);
+    min-height: 420px;
+
+    margin: 0 auto;
+    padding: 80px 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    border-radius: 24px;
+
+    background: var(--color-dark-brown);
+}
+
+
+/* =====================================
+   CTA BACKGROUND IMAGE
+===================================== */
+
+.cta::before {
+    content: '';
+
+    position: absolute;
+    inset: 0;
+
+    background-image: url('../../images/hero-bg.png');
+    background-size: cover;
+    background-position: center;
+
+    z-index: 0;
+}
+
+
+/* =====================================
+   CTA OVERLAY
+===================================== */
+
+.cta-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(36, 21, 15, 0.85);
+
+    z-index: 1;
+}
+
+
+/* =====================================
+   CTA CONTENT
+===================================== */
+
+.cta-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 750px;
+
+    text-align: center;
+}
+
+
+/* =====================================
+   CTA SUBTITLE
+===================================== */
+
+.cta-content .section-subtitle {
+    margin-bottom: 18px;
+
+    color: var(--color-light-gold);
+}
+
+
+/* =====================================
+   CTA HEADING
+===================================== */
+
+.cta-content h2 {
+    margin-bottom: 22px;
+
+    color: var(--color-white);
+
+    font-family: var(--font-heading);
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.cta-content h2 span {
+    color: var(--color-gold);
+}
+
+
+/* =====================================
+   CTA DESCRIPTION
+===================================== */
+
+.cta-content p {
+    max-width: 580px;
+
+    margin: 0 auto 30px;
+
+    color: rgba(255, 255, 255, 0.85);
+
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   CTA BUTTON
+===================================== */
+
+.cta-content .btn {
+    min-width: 170px;
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .cta {
+        width: calc(100% - 36px);
+        min-height: 380px;
+
+        padding: 65px 30px;
+
+        border-radius: 20px;
+    }
+
+    .cta-content h2 {
+        font-size: 36px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 480px) {
+
+    .cta {
+        width: calc(100% - 30px);
+        min-height: 350px;
+
+        padding: 55px 20px;
+
+        border-radius: 16px;
+    }
+
+    .cta-content h2 {
+        font-size: 28px;
+    }
+
+    .cta-content p {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    .cta-content .section-subtitle {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+}
